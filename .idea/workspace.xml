@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="12c4e7cd-0cb5-4bd5-9d0e-3feb282a43b1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/mahmo/OneDrive/Desktop/Louay/Eclipse/Appium" value="39E37lbLa0tDTYZIJrh3v3mcfnH" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "leon019i"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/leon019i/Appium.git",
+    "accountId": "d2460390-8339-4e9d-ac9d-daf21d79dd4e"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="39E37lbLa0tDTYZIJrh3v3mcfnH" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "TestNG.Assignment.AssignmentTest.executor": "Run",
+    "TestNG.DragDropDemo.DragDropDemoTest.executor": "Run",
+    "TestNG.DragDropDemo.executor": "Run",
+    "TestNG.MiscellaneousAppiumActions.Miscellaneous.executor": "Run",
+    "TestNG.MiscellaneousAppiumActions.executor": "Run",
+    "TestNG.eCommerce_tc_1.executor": "Run",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/mahmo/OneDrive/Desktop/Louay/Eclipse/Appium/src/test/java/resources",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\mahmo\OneDrive\Desktop\Louay\Eclipse\Appium\src\test\java\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="FirstAppium.eCommerce" />
+      <recent name="FirstAppium.Appium" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG.eCommerce_tc_1">
+    <configuration name="Assignment.AssignmentTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="Appium" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="FirstAppium.Appium.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="FirstAppium.Appium" />
+      <option name="MAIN_CLASS_NAME" value="FirstAppium.Appium.Assignment" />
+      <option name="METHOD_NAME" value="AssignmentTest" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DragDropDemo.DragDropDemoTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="Appium" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="FirstAppium.Appium.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="FirstAppium.Appium" />
+      <option name="MAIN_CLASS_NAME" value="FirstAppium.Appium.DragDropDemo" />
+      <option name="METHOD_NAME" value="DragDropDemoTest" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MiscellaneousAppiumActions" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="Appium" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="FirstAppium.Appium.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="FirstAppium.Appium" />
+      <option name="MAIN_CLASS_NAME" value="FirstAppium.Appium.MiscellaneousAppiumActions" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MiscellaneousAppiumActions.Miscellaneous" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="Appium" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="FirstAppium.Appium.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="FirstAppium.Appium" />
+      <option name="MAIN_CLASS_NAME" value="FirstAppium.Appium.MiscellaneousAppiumActions" />
+      <option name="METHOD_NAME" value="Miscellaneous" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="eCommerce_tc_1" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="Appium" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="FirstAppium.eCommerce.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="FirstAppium.eCommerce" />
+      <option name="MAIN_CLASS_NAME" value="FirstAppium.eCommerce.eCommerce_tc_1" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.eCommerce_tc_1" />
+        <item itemvalue="TestNG.MiscellaneousAppiumActions" />
+        <item itemvalue="TestNG.MiscellaneousAppiumActions.Miscellaneous" />
+        <item itemvalue="TestNG.Assignment.AssignmentTest" />
+        <item itemvalue="TestNG.DragDropDemo.DragDropDemoTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SeleniumInternalSettingsState">
+    <option name="lastUrl" value="https://github.com/appium/appium-uiautomator2-driver/blob/master/docs/android-mobile-gestures.md" />
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="12c4e7cd-0cb5-4bd5-9d0e-3feb282a43b1" name="Changes" comment="" />
+      <created>1770247237951</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770247237951</updated>
+      <workItem from="1770247239098" duration="6771000" />
+      <workItem from="1770280147628" duration="454000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

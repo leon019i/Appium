@@ -1,0 +1,35 @@
+# Maven build
+/target/
+/test-output/
+
+# Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+/.idea/
+/*.iml
+
+# Eclipse/IDE metadata
+.classpath
+.project
+.settings/
+
+# Node / JS
+/node_modules/
+/dist/
+
+# Logs, env, coverage
+*.log
+npm-debug.log*
+yarn-error.log*
+logs/
+coverage/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
