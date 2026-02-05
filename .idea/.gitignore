@@ -1,8 +1,9 @@
-# Maven build
+# Maven build outputs
 /target/
 /test-output/
+/**/target/
 
-# Java artifacts
+# Compiled Java and packages
 *.class
 *.jar
 *.war
@@ -12,19 +13,28 @@
 /.idea/
 /*.iml
 
-# Eclipse/IDE metadata
+# Eclipse metadata
 .classpath
 .project
 .settings/
 
+# Maven wrapper / config (optional - remove if you intentionally commit .mvn)
+/.mvn/
+
 # Node / JS
 /node_modules/
 /dist/
-
-# Logs, env, coverage
-*.log
 npm-debug.log*
 yarn-error.log*
+
+# Test resources (APK / iOS app bundles) - ignore large binaries in tests
+/src/test/resources/**/*.apk
+/src/test/resources/**/*.aab
+/src/test/resources/**/*.app
+/src/test/resources/**/*TestApp*
+
+# Logs, environment, coverage
+*.log
 logs/
 coverage/
 .env
